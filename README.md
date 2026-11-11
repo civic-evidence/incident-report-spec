@@ -31,6 +31,12 @@ pip install jsonschema referencing
 python tools/validate.py
 ```
 
+## Use of generative AI
+
+In November 2026, before publication, a large language model coding assistant (Claude by Anthropic, through Claude Code) was used extensively in this repository to draft the specification, the JSON Schemas, the profiles, the examples and the validator. The maintainers are responsible for the result and review the changes.
+
+Rules for new contributions are in [CONTRIBUTING.md](CONTRIBUTING.md#generative-ai).
+
 ## License
 
 Specification text: [CC-BY-4.0](LICENSES/CC-BY-4.0.txt). Schemas and examples: [CC0-1.0](LICENSES/CC0-1.0.txt), so they can be embedded anywhere. Tooling: [EUPL-1.2](LICENSE).
