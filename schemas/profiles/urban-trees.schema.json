@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/civic-evidence/incident-report-spec/schemas/profiles/urban-trees.schema.json",
+  "title": "Profile: urban trees",
+  "allOf": [
+    {
+      "$ref": "../incident-report.schema.json"
+    }
+  ],
+  "properties": {
+    "profile": {
+      "const": "urban-trees"
+    },
+    "incident": {
+      "properties": {
+        "type": {
+          "enum": [
+            "felling",
+            "topping",
+            "severe-pruning",
+            "root-damage",
+            "other"
+          ]
+        },
+        "details": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "treeCount": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "species": {
+              "type": "string"
+            },
+            "inventoryId": {
+              "type": "string",
+              "description": "Identifier in a municipal tree inventory, if known."
+            },
+            "publicLand": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/civic-evidence/incident-report-spec/schemas/profiles/waste-dumping.schema.json",
+  "title": "Profile: waste dumping",
+  "allOf": [
+    {
+      "$ref": "../incident-report.schema.json"
+    }
+  ],
+  "properties": {
+    "profile": {
+      "const": "waste-dumping"
+    },
+    "incident": {
+      "properties": {
+        "type": {
+          "enum": [
+            "illegal-dump",
+            "abandoned-waste",
+            "burning",
+            "other"
+          ]
+        },
+        "details": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "estimatedVolumeM3": {
+              "type": "number",
+              "minimum": 0
+            },
+            "materials": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "plastic",
+                  "construction",
+                  "bulky",
+                  "tyres",
+                  "hazardous",
+                  "organic",
+                  "electronic",
+                  "mixed",
+                  "other"
+                ]
+              }
+            },
+            "nearWater": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}
