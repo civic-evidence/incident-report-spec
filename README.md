@@ -33,7 +33,7 @@ python tools/validate.py
 
 ## Use of generative AI
 
-In November 2026, before publication, a large language model coding assistant (Claude by Anthropic, through Claude Code) was used extensively in this repository to draft the specification, the JSON Schemas, the profiles, the examples and the validator. The maintainers are responsible for the result and review the changes.
+A large language model coding assistant was used in preparing this repository (specification draft, schemas and validator). The maintainers are responsible for the result and review the changes.
 
 Rules for new contributions are in [CONTRIBUTING.md](CONTRIBUTING.md#generative-ai).
 
