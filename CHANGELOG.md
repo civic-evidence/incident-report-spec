@@ -9,3 +9,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 ### Added
 
 - Repository structure, governance and licensing files.
+- README: the reference implementation is described as planned.

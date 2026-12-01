@@ -2,7 +2,7 @@
 
 Open specification for **citizen reports of environmental incidents** (for example felling of protected trees or illegal waste dumping) with **verifiable evidence** and a declared **competent authority**.
 
-The goal is interoperability: any reporting tool, municipal system or NGO can produce, exchange and verify compatible reports. The reference implementation is [civic-evidence](https://github.com/civic-evidence/engine).
+The goal is interoperability: any reporting tool, municipal system or NGO can produce, exchange and verify compatible reports. The planned reference implementation is [civic-evidence](https://github.com/civic-evidence/engine), which does not produce or consume conformant reports yet.
 
 > Status: **v0.1.0-draft**. Breaking changes are possible until v1.0.0.
 
