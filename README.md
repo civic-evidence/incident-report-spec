@@ -4,7 +4,7 @@ Open specification for **citizen reports of environmental incidents** (for examp
 
 The goal is interoperability: any reporting tool, municipal system or NGO can produce, exchange and verify compatible reports. The planned reference implementation is [civic-evidence](https://github.com/civic-evidence/engine), which does not produce or consume conformant reports yet.
 
-> Status: **v0.1.0-draft**. Breaking changes are possible until v1.0.0.
+> Status: **v0.1.0-draft**. Breaking changes are possible until v1.0.0. In this draft the JSON Schema is the reference: the normative text states the principles and does not yet describe every property of the schema.
 
 ## Contents
 
@@ -13,7 +13,7 @@ The goal is interoperability: any reporting tool, municipal system or NGO can pr
 | `spec/incident-report.md` | Normative specification |
 | `schemas/incident-report.schema.json` | JSON Schema (draft 2020-12) of the core report |
 | `schemas/profiles/` | Incident profiles: `urban-trees`, `waste-dumping` |
-| `examples/` | Synthetic example reports (no real data) |
+| `examples/` | Synthetic example reports (no real data); `examples/invalid/` holds records the schema must refuse |
 | `docs/open311-mapping.md` | Mapping to Open311 GeoReport v2 |
 
 ## Design principles
