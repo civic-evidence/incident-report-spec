@@ -38,6 +38,16 @@ def main():
             errors += 1
             print(f"{example.name}: {error.json_path}: {error.message}")
         print(f"{example.name}: checked against profile {record['profile']}")
+    # Records in examples/invalid must be refused: they show what the schema excludes
+    for example in sorted((ROOT / "examples" / "invalid").glob("*.json")):
+        record = load(example)
+        schema = by_profile[record["profile"]]
+        validator = Draft202012Validator(schema, registry=registry, format_checker=FormatChecker())
+        if next(validator.iter_errors(record), None) is None:
+            errors += 1
+            print(f"invalid/{example.name}: accepted, but it must be refused")
+        else:
+            print(f"invalid/{example.name}: refused, as expected")
     sys.exit(1 if errors else 0)
 
 

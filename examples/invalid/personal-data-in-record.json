@@ -1,0 +1,67 @@
+{
+  "specVersion": "0.1.0-draft",
+  "id": "5b0f3d6e-8c1a-4e7b-9a52-2f3c4d5e6f70",
+  "profile": "urban-trees",
+  "createdAt": "2026-11-10T09:15:00Z",
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      12.4964,
+      41.9028
+    ],
+    "accuracyMeters": 6,
+    "source": "device-gps"
+  },
+  "incident": {
+    "type": "topping",
+    "observedAt": "2026-11-10T08:50:00Z",
+    "description": "Synthetic example. Three plane trees topped along a public street.",
+    "details": {
+      "treeCount": 3,
+      "species": "Platanus x hispanica",
+      "publicLand": true
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "mediaType": "image/jpeg",
+        "capturedAt": "2026-11-10T08:52:00Z",
+        "capturedAtSource": "exif"
+      }
+    ],
+    "packageHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "jurisdiction": {
+    "country": "IT",
+    "authorities": [
+      {
+        "id": "example-municipality",
+        "name": "Example municipality",
+        "role": "municipality"
+      },
+      {
+        "id": "example-heritage",
+        "name": "Example heritage authority",
+        "role": "heritage"
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "channel": "pec",
+      "authorityId": "example-municipality",
+      "sentAt": "2026-11-10T09:20:00Z"
+    }
+  ],
+  "legalBasis": [
+    {
+      "jurisdiction": "IT",
+      "reference": "Legge 14 gennaio 2013, n. 10"
+    }
+  ],
+  "reporter": {
+    "name": "Synthetic Name"
+  }
+}
